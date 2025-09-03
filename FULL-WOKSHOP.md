@@ -27,5 +27,15 @@ The [`album-viewer`](./album-viewer) is a node application through which the alb
 ## Debug
 
 The easiest way is to open this solution in a GitHub Codespace, or run it locally in a devcontainer.
+## Creating an Azure Storage Account with Azure CLI
 
+To create an Azure Storage Account, use the following command:
+
+```bash
+az storage account create \
+  --name <storage-account-name> \
+  --resource-group <resource-group-name> \
+  --location <location> \
+  --sku Standard_LRS
+  
 Once opened, just open the debug panel in VS Code and run the "All Services" configuration.
